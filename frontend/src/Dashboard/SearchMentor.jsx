@@ -205,8 +205,6 @@ export default function SearchMentor() {
   return (
     <div className="mx-auto max-w-7xl space-y-6">
 
-      {/* HEADER */}
-
       <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">
 
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">

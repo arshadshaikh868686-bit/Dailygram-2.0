@@ -13,7 +13,7 @@ import {
   faCubes,
   faDatabase,
   faLayerGroup,
-  faBoxOpen,
+  faBoxOpen,                  // FontOssom import keya hai 
   faCodeBranch,
   faLaptopCode,
   faFlask,
@@ -67,7 +67,6 @@ export default function Register() {
   const [skillSearch, setSkillSearch] = useState('');
   const [customSkill, setCustomSkill] = useState('');
   const [error, setError] = useState('');
-
   const navigate = useNavigate();
 
   const handleToggleSkill = (skillName) => {
